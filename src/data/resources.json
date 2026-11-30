@@ -1,0 +1,54 @@
+{
+  "introduction": "The internet is an endless library, and I've made a habit of wandering through its most interesting shelves. From developer communities and technical blogs to AI breakthroughs and wonderfully chaotic discussions, these are my favourite knowledge-hunting grounds. Some visits begin with a simple question and end three hours later with twenty open tabs. I call it research; my browser calls it a crisis.",
+  "resources": [
+    {
+      "name": "YouTube",
+      "description": "My unofficial university, where every professor lectures at 1.5× speed.",
+      "url": "https://www.youtube.com/",
+      "logo": "resource-youtube.svg",
+      "coverColor": "#FF0033"
+    },
+    {
+      "name": "GitHub",
+      "description": "My developer treasure hunt. Exploring other people's code to discover my next big idea.",
+      "url": "https://github.com/",
+      "logo": "resource-github.svg",
+      "coverColor": "#171515"
+    },
+    {
+      "name": "Stack Overflow",
+      "description": "My emergency coding hotline. Someone else had my problem five years ago.",
+      "url": "https://stackoverflow.com/questions",
+      "logo": "resource-stackoverflow.svg",
+      "coverColor": "#F58025"
+    },
+    {
+      "name": "Reddit",
+      "description": "The internet's unofficial group chat. Real opinions, wild debates, and surprisingly useful advice.",
+      "url": "https://www.reddit.com/",
+      "logo": "resource-reddit.svg",
+      "coverColor": "#FF4500"
+    },
+    {
+      "name": "Marktechpost",
+      "description": "My AI news radar. Catching tomorrow's technology before yesterday's becomes outdated.",
+      "url": "https://www.marktechpost.com/",
+      "logo": "resource-marktechpost.png",
+      "coverColor": "#173E63"
+    },
+    {
+      "name": "tldr tech",
+      "description": "A Tech news on express. All the important updates, minus the endless scrolling.",
+      "url": "https://tldr.tech/",
+      "logo": "resource-tldr.png",
+      "coverColor": "#273C54"
+    },
+    {
+      "name": "Medium",
+      "description": "My digital reading corner. Smart blogs, fresh perspectives.",
+      "url": "https://medium.com/",
+      "logo": "resource-medium.svg",
+      "coverColor": "#121212"
+    }
+  ]
+}

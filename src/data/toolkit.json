@@ -1,0 +1,94 @@
+{
+  "introduction": "Every great idea needs the right tools, and I've assembled quite the digital crew. From AI-powered coding companions to creative playgrounds, each has played its part in turning my wild ideas into working realities. Some do the heavy lifting, some challenge my thinking, and a few occasionally test my patience. Together, they're my little army of digital brilliance.",
+  "tools": [
+    {
+      "name": "Claude Code",
+      "description": "My premium coding partner. I pay the bills; Claude handles the headaches.",
+      "url": "https://claude.com/product/claude-code",
+      "logos": [
+        "claude-code.png"
+      ]
+    },
+    {
+      "name": "Codex",
+      "description": "My brilliant fresher. Give it crystal-clear instructions, and watch the magic happen.",
+      "url": "https://openai.com/codex/",
+      "logos": [
+        "codex.png"
+      ]
+    },
+    {
+      "name": "Ollama",
+      "description": "My offline backup buddy. No internet, no subscriptions, no drama.",
+      "url": "https://ollama.com/download/windows",
+      "logos": [
+        "ollama.svg"
+      ]
+    },
+    {
+      "name": "Arena AI",
+      "description": "Where premium models enter the ring, and my wallet stays in the audience.",
+      "url": "https://arena.ai/",
+      "logos": [
+        "lmarena.png"
+      ]
+    },
+    {
+      "name": "Gemini AI",
+      "description": "My research detective. I bring the questions; Gemini investigates the mysteries.",
+      "url": "https://gemini.google/desktop/",
+      "logos": [
+        "googlegemini.svg"
+      ]
+    },
+    {
+      "name": "Qwen AI",
+      "description": "My brainstorming machine. One tiny idea goes in; an entire report comes out.",
+      "url": "https://chat.qwen.ai/",
+      "logos": [
+        "qwen-brand.png"
+      ]
+    },
+    {
+      "name": "GitHub (Repo & Skills)",
+      "description": "My AI's training ground. Borrowing developer wisdom to make machines think smarter.",
+      "url": "https://github.com/",
+      "logos": [
+        "github.svg"
+      ]
+    },
+    {
+      "name": "Google AI Studio",
+      "description": "My after-hours creativity lab. Random ideas enter; unexpected experiments escape.",
+      "url": "https://aistudio.google.com/apps",
+      "logos": [
+        "googleai.png"
+      ]
+    },
+    {
+      "name": "Lovable AI & Bolt AI",
+      "description": "My digital interior designers. I bring the imagination; they make the pixels look expensive.",
+      "url": "https://lovable.dev/dashboard",
+      "logos": [
+        "lovable.png",
+        "bolt.png"
+      ]
+    },
+    {
+      "name": "VS Code",
+      "description": "My coding playground. An empty editor, unlimited experiments, and AI doing the heavy lifting.",
+      "url": "https://code.visualstudio.com/download",
+      "logos": [
+        "vscode-brand.png"
+      ]
+    },
+    {
+      "name": "Google Antigravity",
+      "description": "My premium AI football club. Star players, limited match time, and a strict usage referee.",
+      "url": "https://antigravity.google/",
+      "logos": [
+        "antigravity.png"
+      ]
+    }
+  ]
+}

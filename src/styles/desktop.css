@@ -1,0 +1,112 @@
+.mac-desktop {
+  --ink: light-dark(#211d1a,#faf5ef);
+  --muted: light-dark(#5c4c42,#e3d6cb);
+  --surface: light-dark(rgb(255 246 235 / .84),rgb(40 33 32 / .86));
+  --edge: light-dark(#fff9,#ffffff44);
+  --selection: light-dark(#235dac,#27589a);
+  --focus: light-dark(#064cac,#a6d1ff);
+  position: absolute; inset: 0; display: grid;
+  grid-template-rows: 30px minmax(0,1fr) auto;
+  color: var(--ink);
+}
+.mac-desktop .glass {
+  background: var(--surface);
+  backdrop-filter: blur(14px) saturate(1.15);
+  border: 1px solid var(--edge);
+  box-shadow: 0 3px 14px #27150c33, inset 0 1px 0 #ffffff39;
+}
+.mac-menu, .menu-items, .menu-status, .menu-battery {
+  display: flex; align-items: center; white-space: nowrap;
+}
+.mac-menu { justify-content: space-between; padding: 0 18px; font-size: 13px; }
+.mac-desktop .mac-menu { border-width: 0 0 1px; }
+.menu-items { gap: 19px; }
+.menu-status { gap: 14px; font-size: 12px; font-weight: 550; font-variant-numeric: tabular-nums; }
+.menu-apple { width: 17px; height: 18px; }
+.menu-battery { gap: 5px; }
+.menu-battery i { position: relative; width: 21px; height: 10px; border: 1px solid currentColor; border-radius: 3px; padding: 1px; }
+.menu-battery i::after { position: absolute; content: ''; right: -3px; top: 2px; height: 4px; width: 1.5px; background: currentColor; }
+.menu-battery b { display: block; height: 100%; background: currentColor; border-radius: 1px; }
+.control-center { display: grid; }
+.control-center svg { width: 16px; height: 10px; stroke-width: 3; }
+.workspace {
+  padding: clamp(12px,2vh,24px) clamp(12px,1.3vw,28px);
+  min-height: 0; display: flex; justify-content: space-between; gap: 24px;
+}
+.widgets { display: flex; flex-direction: column; align-items: flex-start; gap: 15px; }
+.analog { width: clamp(114px,15vh,156px); aspect-ratio: 1; border-radius: 50%; }
+.hand { transform-origin: 80px 80px; }
+.calendar {
+  width: clamp(178px,14vw,212px); padding: 12px; border-radius: 20px;
+  text-align: left; font-variant-numeric: tabular-nums;
+}
+.calendar-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+.calendar-head select { max-width: 66%; font-size: 14px; font-weight: 720; cursor: pointer; }
+.calendar-head input { width: 4.4ch; appearance: textfield; color: var(--muted); font-size: 13px; text-align: right; }
+.calendar-head input::-webkit-inner-spin-button { appearance: none; }
+.calendar-head option { background: Canvas; color: CanvasText; }
+.month-grid { display: grid; grid-template-columns: repeat(7,1fr); grid-auto-rows: 20px; justify-items: center; align-items: center; font-size: 11px; min-height: 140px; align-content: start; }
+.month-grid span { width: 20px; text-align: center; line-height: 20px; }
+.month-grid .weekday { color: var(--muted); font-weight: 680; font-size: 10px; }
+.month-grid [aria-current] { border-radius: 50%; background: #ae3526; color: white; font-weight: bold; }
+.calendar-nav { display: flex; justify-content: space-between; align-items: center; padding-top: 5px; border-top: 1px solid color-mix(in srgb,currentColor 13%,transparent); }
+.calendar-nav button { display: grid; place-items: center; min-width: 25px; min-height: 24px; border-radius: 6px; font-size: 11px; font-weight: 650; cursor: pointer; }
+.calendar-nav button:hover { background: color-mix(in srgb,currentColor 10%,transparent); }
+.mac-desktop :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.app-grid {
+  display: grid; grid-auto-flow: column; direction: rtl;
+  grid-template-rows: repeat(auto-fill,minmax(98px,1fr)); grid-auto-columns: 108px;
+  max-height: 810px; align-items: start; min-height: 0;
+}
+.shortcut { direction: ltr; display: grid; align-content: start; justify-items: center; gap: 4px; border-radius: 10px; cursor: pointer; }
+.app-grid .shortcut { width: 100%; }
+.app-art {
+  position: relative; display: block; width: clamp(56px,6.6vh,72px); aspect-ratio: 1;
+  overflow: hidden; border-radius: 23%; background: linear-gradient(165deg,var(--top),var(--bottom));
+  box-shadow: inset 0 1px 1px #fffc,inset 0 -2px 3px #0003,0 2px 4px #0005;
+  transition: transform .14s ease;
+}
+.app-art svg { display: block; width: 100%; height: 100%; filter: drop-shadow(0 1px 1px #0004); }
+.app-art::after { content: ''; position: absolute; inset: 0; border-radius: inherit; border: 1px solid #ffffff38; pointer-events: none; }
+.shortcut:hover .app-art { transform: translateY(-2px); }
+.shortcut:active .app-art { transform: scale(.96); }
+.app-label { color: light-dark(white,#fff9f3); font-size: 11px; font-weight: 620; line-height: 14px; padding: 1px 3px; border-radius: 4px; text-shadow: 0 1px 3px black,0 0 4px #000b; }
+.shortcut[data-selected] .app-label { background: var(--selection); text-shadow: none; }
+.mac-dock { justify-self: center; display: flex; align-items: center; gap: 8px; padding: 7px; margin-bottom: 10px; border-radius: 19px; }
+.mac-desktop .mac-dock { background: light-dark(#ffe5cf77,#32272299); }
+.mac-dock .app-art { width: clamp(43px,5.7vh,60px); }
+@media (max-height: 650px) {
+  .app-grid { grid-template-rows: repeat(auto-fill,minmax(85px,1fr)); }
+  .app-grid .app-art { width: 48px; }
+  .widgets { gap: 8px; }
+  .analog { width: 100px; }
+}
+@media (max-height: 460px) {
+  .workspace { overflow: auto; }
+  .widgets { flex-direction: row; }
+  .app-grid { grid-template-rows: repeat(3,88px); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .mac-menu,.widgets,.month-grid { animation: mac-fade .24s ease-out both; }
+  .app-grid .shortcut { animation: mac-fade .22s ease-out both; animation-delay: calc(var(--index)*15ms); }
+  .mac-dock { animation: dock-arrive .32s ease-out both; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .shortcut .app-art { transition: none; transform: none; }
+}
+@keyframes mac-fade { from { opacity: 0; } }
+@keyframes dock-arrive { from { opacity: 0; transform: translateY(7px); } }
+.app-art:has(img[src*="activities.svg"]) {background:linear-gradient(145deg,#ffb85c,#d94b22)}
+
+.mac-menu .mac-menus {height:100%;gap:clamp(8px,1.25vw,19px)}
+.mac-menu .mac-menus>div,.mac-menu .mac-menus>div>button {height:100%;display:flex;align-items:center}
+.mac-menu .mac-menus>div>button {font-family:inherit;line-height:1}
+.mac-menu .menu-drop {transform-origin:top left}
+@media(prefers-reduced-motion:no-preference){
+  .mac-menu .menu-drop {animation:menuFadeIn .15s cubic-bezier(.23,1,.32,1) both}
+}
+@keyframes menuFadeIn {from{opacity:0;transform:scale(.95) translateY(-5px)}to{opacity:1;transform:none}}
+.mac-menu .menu-drop {min-width:220px;backdrop-filter:blur(14px);background:light-dark(#f1eef3eb,#29272ee8)}
+.mac-menu .menu-drop hr {border:0;border-top:1px solid #8884;margin:4px 6px}
+.mac-menu .menu-drop button {display:flex;align-items:center;justify-content:space-between;gap:16px}
+.mac-menu .menu-drop small {opacity:.7}

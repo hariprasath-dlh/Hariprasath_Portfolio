@@ -1,0 +1,36 @@
+.window-layer { position:absolute; inset:34px 6px 100px; z-index:3; pointer-events:none }
+.window-layer.mobile { inset:0 }
+.window-layer.tablet { inset:36px 8px 112px }
+@media(max-width:819px){.window-layer.tablet { inset:0 }}
+.window-layer.desktop[data-maximized] { inset:34px 0 0 }
+.safari-window { position:absolute;display:flex;flex-direction:column;overflow:hidden;border-radius:13px;background:light-dark(white,black);color:CanvasText;border:1px solid #8886;box-shadow:0 12px 44px #0005;text-align:left;outline:none }
+.full-view { border:0;border-radius:0;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom) }
+.window-title { display:flex;align-items:center;position:relative;justify-content:space-between;min-height:44px;padding:0 15px;background:light-dark(#f2f2f4,#252527);border-bottom:1px solid #8884;touch-action:none;user-select:none }
+.window-title strong { position:absolute;inset-inline:21%;display:flex;align-items:center;justify-content:center;gap:7px;font-size:13px;pointer-events:none;text-align:center;line-height:1.1 }
+.window-title .app-art { width:23px;flex-shrink:0 }
+.window-title>button { color:light-dark(#2255a5,#9bc1ff);font-size:13px;cursor:pointer }
+.traffic {display:flex;gap:6px}
+.traffic button {width:14px;height:14px;background:#ff6057;border-radius:50%;font:bold 11px/14px system-ui;color:#382121;cursor:pointer}
+.traffic button:nth-child(2){background:#ffbd2f}.traffic button:nth-child(3){background:#2ac846}
+.traffic span{opacity:0}.traffic:hover span,.traffic button:focus-visible span{opacity:1}
+.window-body { flex:1;overflow:auto;min-height:0;padding:24px;user-select:text;background:light-dark(white,black) }
+.window-body>p:only-child { color:GrayText;font-size:14px }
+.safari-window .indicator-target { align-self:center;color:CanvasText }.safari-window .handheld-indicator {background:currentColor}
+.resize-edge {position:absolute;touch-action:none}
+.resize-edge.n,.resize-edge.s {left:8px;right:8px;height:5px;cursor:ns-resize}
+.resize-edge.e,.resize-edge.w {top:8px;bottom:8px;width:5px;cursor:ew-resize}
+.resize-edge.n,.resize-edge.nw,.resize-edge.ne {top:0}.resize-edge.s,.resize-edge.sw,.resize-edge.se {bottom:0}
+.resize-edge.w,.resize-edge.nw,.resize-edge.sw {left:0}.resize-edge.e,.resize-edge.ne,.resize-edge.se {right:0}
+.resize-edge:is(.nw,.ne,.sw,.se){width:10px;height:10px}.resize-edge:is(.nw,.se){cursor:nwse-resize}.resize-edge:is(.ne,.sw){cursor:nesw-resize}
+.window-preview {display:block;overflow:hidden;border:1px solid #8884;border-radius:7px;margin-top:6px}
+.window-preview .window-body {height:70px;padding:8px;text-align:left}.window-preview .window-body p{font-size:10px}
+
+
+.window-actions {display:flex;gap:2px;margin-left:auto}
+.window-actions button {width:26px;height:25px;border-radius:4px;color:CanvasText;font:16px/1 system-ui;cursor:pointer}
+.window-actions button:hover,.window-actions button:focus-visible {background:color-mix(in srgb,CanvasText 15%,transparent)}
+.window-actions button:last-child:hover {background:#b82530;color:white}
+.safari-window:has(.window-actions) .window-title strong {inset-inline:68px 100px}
+.window-layer[data-active-window="works"] {z-index:40}
+.window-layer[data-active-window="works"] .safari-window[data-window-id="works"] {z-index:50!important}
+.window-layer[data-active-window="works"] .safari-window:not([data-window-id="works"]) {visibility:hidden;pointer-events:none}

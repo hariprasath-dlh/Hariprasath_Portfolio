@@ -1,0 +1,31 @@
+[data-window-id="music"] .window-body {padding:0;background:Canvas}
+.music-page {min-height:100%;padding:clamp(22px,4vw,52px);background:Canvas;color:CanvasText;overflow:hidden}
+.music-heading {max-width:1050px;margin:0 auto 28px}
+.music-heading h1 {margin:0;font:800 clamp(42px,7vw,78px)/.95 "Barlow Condensed",sans-serif;letter-spacing:-.025em}
+.music-heading p {margin:8px 0 0;color:GrayText;font:400 14px/1.5 "Plus Jakarta Sans",sans-serif}
+.spotify-playlist {max-width:520px;margin:0 auto 34px}
+.playlist-heading {display:flex;align-items:center;gap:10px;margin:0 0 12px;position:relative}
+.playlist-heading h2 {margin:0;font:700 18px/1.3 "Plus Jakarta Sans",sans-serif;letter-spacing:-.02em}
+.spotify-mark {position:relative;display:block;flex:none;width:27px;height:27px;border-radius:50%;background:#1ED760;box-shadow:inset 0 1px #ffffff75,0 2px 5px #0003}
+.spotify-mark i {position:absolute;left:6px;width:15px;height:5px;border-top:2px solid #101411;border-radius:50%;transform:rotate(8deg)}
+.spotify-mark i:nth-child(1){top:8px}.spotify-mark i:nth-child(2){top:12px;left:7px;width:13px}.spotify-mark i:nth-child(3){top:16px;left:8px;width:11px}
+.sound-pulse {display:flex;align-items:center;gap:2px;height:18px;margin-right:3px}
+.sound-pulse i {width:2px;height:5px;border-radius:2px;background:#1ED760;animation:sound-pulse .62s ease-in-out infinite alternate}
+.sound-pulse i:nth-child(2){height:12px;animation-delay:.12s}.sound-pulse i:nth-child(3){height:8px;animation-delay:.24s}.sound-pulse i:nth-child(4){height:15px;animation-delay:.08s}
+.spotify-frame {width:100%;overflow:hidden;border-radius:12px;background:#121212;line-height:0}
+.spotify-frame iframe {display:block;width:100%;height:352px;border:0;border-radius:12px}
+.spotify-open {display:inline-flex;align-items:center;gap:8px;margin-top:11px;padding:9px 14px;border-radius:999px;background:#1ED760;color:#101411;text-decoration:none;font:700 12px/1 system-ui,sans-serif;transition:filter .16s,transform .16s}
+.spotify-open:hover {filter:brightness(.94);transform:translateY(-1px)}
+.spotify-fallback {font:12px/1.5 "Plus Jakarta Sans",sans-serif;color:GrayText}
+.spotify-fallback a {color:CanvasText}
+.artists-section {max-width:1050px;margin:0 auto}
+.artists-section h2 {margin:0 0 17px;font:700 13px/1.3 "Plus Jakarta Sans",sans-serif;letter-spacing:.055em}
+.music-artists {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px 18px;padding:0;margin:0;list-style:none}
+.music-artist {display:grid;justify-items:center;align-content:start;gap:8px;min-width:0;text-align:center}
+.music-artist img {display:block;width:clamp(76px,9vw,112px);aspect-ratio:1;object-fit:cover;object-position:center;border-radius:50%;outline:2px solid transparent;outline-offset:3px;transition:transform .18s ease-out,outline-color .18s ease-out}
+.music-artist span {max-width:150px;font:600 12px/1.35 "Plus Jakarta Sans",sans-serif}
+@media(hover:hover){.music-artist:hover img {transform:scale(1.045);outline-color:#1ED760}}
+@media(max-width:1023px){.music-artists{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 14px}.music-artist img{width:clamp(76px,12vw,104px)}}
+@media(max-width:600px){.music-page{padding:22px 16px}.music-heading{margin-bottom:24px}.music-heading h1{font-size:50px}.music-heading p{font-size:13px}.spotify-playlist{margin-bottom:28px}.spotify-frame iframe{height:352px}.artists-section h2{font-size:12px}.music-artists{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}.music-artist img{width:clamp(88px,26vw,124px)}.music-artist span{font-size:12px}}
+@keyframes sound-pulse{from{transform:scaleY(.55);opacity:.65}to{transform:scaleY(1);opacity:1}}
+@media(prefers-reduced-motion:reduce){.music-artist img,.spotify-open,.sound-pulse i{animation:none;transition:none}.sound-pulse i{transform:none;opacity:.8}}

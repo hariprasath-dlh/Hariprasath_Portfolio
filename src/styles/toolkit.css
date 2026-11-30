@@ -1,0 +1,21 @@
+[data-window-id="toolkit"] .window-body {padding:0;background:Canvas}
+.toolkit-page {min-height:100%;padding:clamp(22px,4.5vw,60px);background:Canvas;color:CanvasText}
+.toolkit-intro {max-width:1040px;margin:0 auto clamp(25px,4vw,45px)}
+.toolkit-eyebrow {font:700 10px/1.2 system-ui,sans-serif;letter-spacing:.18em;color:GrayText;margin:0 0 11px}
+.toolkit-intro h1 {font:800 clamp(34px,5.5vw,66px)/.98 "Barlow Condensed",sans-serif;letter-spacing:-.025em;margin:0 0 15px}
+.toolkit-intro>p:last-child {max-width:800px;font:400 14px/1.7 "Plus Jakarta Sans",sans-serif;margin:0}
+.toolkit-list {max-width:1040px;margin:0 auto;border-top:1px solid color-mix(in srgb,CanvasText 16%,transparent)}
+.tool-row {position:relative;display:grid;grid-template-columns:minmax(220px,.85fr) minmax(0,1.5fr) 24px;align-items:center;gap:clamp(18px,3vw,42px);padding:18px 10px;border-bottom:1px solid color-mix(in srgb,CanvasText 14%,transparent);color:inherit;text-decoration:none;transition:background-color .16s ease-out;cursor:pointer}
+.tool-row:hover,.tool-row:focus-visible {background:color-mix(in srgb,CanvasText 4%,Canvas)}
+.tool-row:active {background:color-mix(in srgb,CanvasText 8%,Canvas)}
+.tool-identity {display:flex;align-items:center;gap:14px;min-width:0}
+.tool-logos {display:flex;align-items:center;flex:none}
+.tool-logos img {width:40px;height:40px;object-fit:contain;border-radius:12px;padding:5px;background:color-mix(in srgb,CanvasText 5%,Canvas)}
+.tool-logos img+img {margin-left:-8px;border:2px solid Canvas}
+.tool-identity strong {font:700 15px/1.3 "Plus Jakarta Sans",sans-serif;letter-spacing:-.02em}
+.tool-description {font:400 13px/1.6 "Plus Jakarta Sans",sans-serif;color:color-mix(in srgb,CanvasText 88%,transparent)}
+.tool-external {color:GrayText;justify-self:end;flex:none;transition:transform .16s ease-out}
+.tool-row:hover .tool-external,.tool-row:focus-visible .tool-external {transform:translate(2px,-2px)}
+.tool-row:focus-visible {outline:2px solid Highlight;outline-offset:-2px}
+@media(max-width:600px){.toolkit-page{padding:22px 16px}.toolkit-intro h1{font-size:40px}.tool-row{grid-template-columns:44px minmax(0,1fr) 19px;align-items:start;gap:10px;padding:15px 3px}.tool-identity{display:contents}.tool-logos{grid-column:1;grid-row:1 / span 2}.tool-logos img{width:40px;height:40px;border-radius:11px}.tool-identity strong{grid-column:2;grid-row:1;padding-right:3px;font-size:14px}.tool-description{grid-column:2;grid-row:2;font-size:12px;line-height:1.55;padding-right:2px}.tool-external{grid-column:3;grid-row:1;width:16px;height:16px;margin-top:2px}}
+@media(prefers-reduced-motion:reduce){.tool-row,.tool-external{transition:none}}

@@ -1,0 +1,100 @@
+export type MenuEntry = {label?:string;action?:string;shortcut?:string;type?:'separator';hasSubmenu?:boolean}
+// Default Finder menus
+export const referenceMenus: {label:string;items:MenuEntry[]}[] = [
+  {
+    label: 'File',
+    items: [
+      { label: 'New Tab', action: 'new-tab', shortcut: '⌘T' },
+      { label: 'New Window', action: 'new-window', shortcut: '⌘N' },
+      { label: 'New Private Window', action: 'new-private', shortcut: '⇧⌘N' },
+      { type: 'separator' },
+      { label: 'Open File...', action: 'open-file', shortcut: '⌘O' },
+      { label: 'Open Location...', action: 'open-location', shortcut: '⌘L' },
+      { type: 'separator' },
+      { label: 'Close Window', action: 'close-window', shortcut: '⇧⌘W' },
+      { label: 'Close Tab', action: 'close-tab', shortcut: '⌘W' },
+      { label: 'Save Page As...', action: 'save-page', shortcut: '⌘S' },
+      { type: 'separator' },
+      { label: 'Share', action: 'share', hasSubmenu: true },
+      { type: 'separator' },
+      { label: 'Print...', action: 'print', shortcut: '⌘P' },
+    ],
+  },
+  {
+    label: 'Edit',
+    items: [
+      { label: 'Undo', action: 'undo', shortcut: '⌘Z' },
+      { label: 'Redo', action: 'redo', shortcut: '⇧⌘Z' },
+      { type: 'separator' },
+      { label: 'Cut', action: 'cut', shortcut: '⌘X' },
+      { label: 'Copy', action: 'copy', shortcut: '⌘C' },
+      { label: 'Paste', action: 'paste', shortcut: '⌘V' },
+      { label: 'Select All', action: 'select-all', shortcut: '⌘A' },
+      { type: 'separator' },
+      { label: 'Find', action: 'find', shortcut: '⌘F' },
+      { label: 'Find Next', action: 'find-next', shortcut: '⌘G' },
+      { label: 'Find Previous', action: 'find-prev', shortcut: '⇧⌘G' },
+      { type: 'separator' },
+      { label: 'Emoji & Symbols', action: 'emoji', shortcut: '⌃⌘␣' },
+    ],
+  },
+  {
+    label: 'View',
+    items: [
+      { label: 'as Icons', action: 'view-icons', shortcut: '⌘1' },
+      { label: 'as List', action: 'view-list', shortcut: '⌘2' },
+      { label: 'as Columns', action: 'view-columns', shortcut: '⌘3' },
+      { label: 'as Gallery', action: 'view-gallery', shortcut: '⌘4' },
+      { type: 'separator' },
+      { label: 'Use Stacks', action: 'use-stacks', shortcut: '⌃⌘0' },
+      { label: 'Sort By', action: 'sort-by', hasSubmenu: true },
+      { type: 'separator' },
+      { label: 'Hide Sidebar', action: 'hide-sidebar', shortcut: '⌥⌘S' },
+      { label: 'Show Preview', action: 'show-preview', shortcut: '⇧⌘P' },
+      { type: 'separator' },
+      { label: 'Enter Full Screen', action: 'fullscreen', shortcut: '⌃⌘F' },
+    ],
+  },
+  {
+    label: 'Window',
+    items: [
+      { label: 'Minimize', action: 'minimize', shortcut: '⌘M' },
+      { label: 'Zoom', action: 'zoom' },
+      { type: 'separator' },
+      { label: 'Cycle Through Windows', action: 'cycle-windows', shortcut: '⌘`' },
+      { type: 'separator' },
+      { label: 'Bring All to Front', action: 'bring-to-front' },
+    ],
+  },
+  {
+    label: 'Help',
+    items: [
+      { label: 'Search', action: 'search-help' },
+      { type: 'separator' },
+      { label: 'App Help', action: 'app-help' },
+      { label: 'Keyboard Shortcuts', action: 'shortcuts' },
+      { type: 'separator' },
+      { label: 'Contact Support', action: 'contact-support' },
+    ],
+  },
+];
+
+// Apple menu items
+export const appleEntries: MenuEntry[] = [
+  { label: 'About This Mac', action: 'about' },
+  { type: 'separator' },
+  { label: 'System Settings', action: 'preferences' },
+  { label: 'App Store...', action: 'app-store' },
+  { type: 'separator' },
+  { label: 'Recent Items', action: 'recent', hasSubmenu: true },
+  { type: 'separator' },
+  { label: 'Force Quit Applications...', action: 'force-quit', shortcut: '⌥⌘⎋' },
+  { type: 'separator' },
+  { label: 'Sleep', action: 'sleep' },
+  { label: 'Restart...', action: 'restart' },
+  { label: 'Shut Down...', action: 'shutdown' },
+  { type: 'separator' },
+  { label: 'Lock Screen', action: 'lock', shortcut: '⌃⌘Q' },
+  { label: 'Log Out...', action: 'logout', shortcut: '⇧⌘Q' },
+];
+

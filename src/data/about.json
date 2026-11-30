@@ -1,0 +1,33 @@
+{
+  "intro": "Hi, I am a B.Tech graduate in **Artificial Intelligence and Data Science**, currently living in **Coimbatore, Tamil Nadu, India**. I am passionate about engineering intelligent applications, scalable full-stack solutions, and reliable software systems. My technical capabilities encompass REST API development, LLM integration, Retrieval-Augmented Generation (RAG), multi-agent orchestration using CrewAI and Orchestron, and AI-powered automation. I also work with Playwright, Postman, and GitHub Actions to enable end-to-end testing, API validation, and CI/CD workflows. With a multidisciplinary engineering approach, I can contribute across development, artificial intelligence, and quality assurance while taking ownership, collaborating effectively with teams, and delivering high-quality solutions within defined timelines.",
+  "questions": [
+    [
+      "01. AgentGuard intercepts AI tool calls. But what happens when the AI itself becomes the security threat?",
+      "That's precisely why I don't believe an AI agent should police itself. AgentGuard places independent policy enforcement between an agent's intentions and its actions, checking permissions, risk, and budgets before execution. Even the smartest agent shouldn't have unrestricted access to the keys. Intelligence is impressive; accountability is non-negotiable."
+    ],
+    [
+      "02. RootMind can identify incidents and suggest fixes. Would you actually trust AI to repair a production system?",
+      "I'd trust it to investigate, correlate evidence, and propose a solution—not blindly rewrite production code. RootMind combines anomaly detection with AI-assisted root-cause analysis, but a convincing explanation isn't the same as a verified fix. My philosophy is simple: automate the investigation, validate the intervention. Production servers aren't experimental playgrounds."
+    ],
+    [
+      "03. DocuSphere runs RAG locally. Why sacrifice powerful cloud models for an offline system?",
+      "Because sometimes privacy is more valuable than an extra billion parameters. DocuSphere combines local embeddings, FAISS retrieval, and Ollama to answer questions without depending on external AI services. It gives me greater control over document processing and where information travels. Not every intelligent system needs an internet connection—or a monthly invoice."
+    ],
+    [
+      "04. AutoPrepAI automates data cleaning. How do you stop automation from quietly corrupting the dataset?",
+      "By treating preprocessing as an engineering decision, not a magical cleanup button. AutoPrepAI profiles the data, applies explicit cleaning rules, and separates the target during feature transformations to reduce leakage risks. Its baseline evaluation helps examine the processed output. Clean-looking data means very little if you've accidentally cleaned away the truth."
+    ],
+    [
+      "05. Why should I pay your salary when an AI subscription costs less than my office coffee budget?",
+      "Because you're hiring someone to own the outcome, not merely generate the output. AI can produce code remarkably quickly, but someone still has to define the problem, challenge assumptions, integrate the pieces, and investigate failures. I use AI to accelerate execution while retaining responsibility for the decisions. The subscription gives you assistance; I bring accountability."
+    ],
+    [
+      "06. If AI knows more programming languages than you, what makes you the better investment?",
+      "Knowing syntax and exercising engineering judgment are two very different skills. AI can suggest a dozen architectures in seconds; my responsibility is to determine which one fits the constraints, risks, and long-term objectives. I don't need to outmemorize a model to work effectively with it. I'd rather make one good decision than generate ten impressive mistakes."
+    ],
+    [
+      "07. Suppose AI builds your entire product overnight. What value would you bring to the company the next morning?",
+      "I'd start by asking whether we built the right product in the first place. Then I'd examine its reliability, security, usability, and whether anyone genuinely needs it. Generating software is becoming cheaper; deciding what deserves to exist is still difficult. If AI handles the construction, I want to be the person making sure we're building something worth constructing."
+    ]
+  ]
+}

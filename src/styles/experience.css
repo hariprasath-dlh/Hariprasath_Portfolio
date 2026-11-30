@@ -1,0 +1,18 @@
+[data-window-id="experiences"] .window-body {padding:0;background:Canvas}
+.experience-page {min-height:100%;padding:clamp(22px,5vw,64px);background:Canvas;color:CanvasText}
+.experience-page>header,.experience-profile,.experience-domains,.experience-overview,.experience-areas {max-width:970px;margin-inline:auto}
+.experience-page>header h1 {font:800 clamp(42px,7vw,82px)/.95 "Barlow Condensed",sans-serif;letter-spacing:-.025em;margin:0 0 clamp(22px,4vw,42px)}
+.experience-profile {display:grid;grid-template-columns:84px 1fr;align-items:center;gap:20px;padding-bottom:24px;border-bottom:1px solid color-mix(in srgb,CanvasText 17%,transparent)}
+.company-mark {width:80px;aspect-ratio:1;border-radius:20px;display:grid;place-items:center;background:linear-gradient(145deg,#fafafa,#ececec);color:#737373;border:1px solid #8884;font:700 24px/1 "Plus Jakarta Sans",sans-serif}
+.experience-profile h2 {margin:0;font:700 clamp(20px,3vw,29px)/1.2 "Plus Jakarta Sans",sans-serif}
+.experience-profile p {margin:4px 0 0;font:500 14px/1.4 "Plus Jakarta Sans",sans-serif}
+.experience-location {color:GrayText;font-size:12px!important}
+.experience-domains {display:flex;gap:9px;padding:19px 0;border-bottom:1px solid color-mix(in srgb,CanvasText 17%,transparent)}
+.experience-domains span {padding:8px 12px;border-radius:999px;background:color-mix(in srgb,CanvasText 7%,Canvas);font:600 11px/1.1 system-ui,sans-serif}
+.experience-overview,.experience-areas {padding-top:25px}
+.experience-overview h2,.experience-areas h2 {font:700 12px/1.2 system-ui,sans-serif;letter-spacing:.12em;margin:0 0 12px}
+.experience-overview p {font:400 14px/1.75 "Plus Jakarta Sans",sans-serif;margin:0}
+.experience-areas ul {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px 12px;padding:0;margin:0;list-style:none}
+.experience-areas li {display:flex;align-items:center;gap:9px;font:500 12px/1.3 "Plus Jakarta Sans",sans-serif}
+.experience-areas svg {width:20px;height:20px;flex:none;color:light-dark(#536a7d,#a9c2d6)}
+@media(max-width:600px){.experience-page{padding:22px 18px}.experience-profile{grid-template-columns:62px 1fr;gap:13px}.company-mark{width:60px;border-radius:15px}.experience-domains{gap:6px;flex-wrap:wrap}.experience-domains span{font-size:10px;padding:7px 9px}.experience-overview p{font-size:13px;line-height:1.68}.experience-areas ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 8px}.experience-areas li{display:grid;justify-items:start;font-size:11px}.experience-areas svg{width:19px}}

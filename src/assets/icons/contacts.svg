@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="tile" x1="8" y1="5" x2="119" y2="123" gradientUnits="userSpaceOnUse"><stop stop-color="#f6f6f3"/><stop offset="1" stop-color="#b9bdc4"/></linearGradient>
+    <linearGradient id="cover" x1="29" y1="16" x2="96" y2="114" gradientUnits="userSpaceOnUse"><stop stop-color="#f7f8f9"/><stop offset=".48" stop-color="#dce0e5"/><stop offset="1" stop-color="#aeb5bd"/></linearGradient>
+    <linearGradient id="page" x1="35" y1="25" x2="91" y2="104" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset="1" stop-color="#e8ebee"/></linearGradient>
+    <linearGradient id="shade" x1="30" y1="14" x2="88" y2="110" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <filter id="drop" x="13" y="7" width="103" height="117" filterUnits="userSpaceOnUse"><feGaussianBlur in="SourceAlpha" stdDeviation="4"/><feOffset dy="3"/><feComponentTransfer><feFuncA type="linear" slope=".24"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="128" height="128" rx="29" fill="url(#tile)"/>
+  <rect width="128" height="128" rx="29" fill="#fff" fill-opacity=".12"/>
+  <g filter="url(#drop)">
+    <rect x="27" y="15" width="77" height="99" rx="9" fill="#7d858e"/>
+    <rect x="23" y="13" width="77" height="99" rx="9" fill="url(#cover)" stroke="#fff" stroke-opacity=".75"/>
+    <path d="M31 16h62a5 5 0 0 1 5 5v83a5 5 0 0 1-5 5H31z" fill="url(#page)"/>
+    <path d="M31 16h8v91h-8z" fill="#9aa2ab"/>
+    <path d="M39 16h2v91h-2z" fill="#fff" fill-opacity=".85"/>
+    <rect x="96" y="26" width="10" height="18" rx="2" fill="#ff6259"/>
+    <rect x="96" y="46" width="10" height="18" rx="2" fill="#ffbd2e"/>
+    <rect x="96" y="66" width="10" height="18" rx="2" fill="#27c840"/>
+    <rect x="96" y="86" width="10" height="18" rx="2" fill="#42a5f5"/>
+    <circle cx="67" cy="48" r="13" fill="#b3bac2"/>
+    <path d="M44 83c1-13 9-20 23-20s22 7 23 20v2H44z" fill="#b3bac2"/>
+    <path d="M47 94h41" stroke="#c8cdd2" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <path d="M29 17c0-1.1.9-2 2-2h60c-8 13-12 39-12 74 0 9 1 17 2 23H31a2 2 0 0 1-2-2z" fill="url(#shade)"/>
+  <rect x="1" y="1" width="126" height="126" rx="28" stroke="#fff" stroke-opacity=".38"/>
+</svg>

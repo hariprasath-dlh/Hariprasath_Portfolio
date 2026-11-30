@@ -1,0 +1,113 @@
+.device-screen {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  isolation: isolate;
+  background: #000;
+  color: white;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.lock-layer, .home-wallpaper, .lock-wallpaper {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.lock-layer { overflow: hidden; touch-action: none; background: #111; }
+.home-wallpaper, .lock-wallpaper { object-fit: cover; pointer-events: none; }
+.lock-wallpaper { object-position: 50% 51%; }
+[data-device="desktop"] .lock-wallpaper {
+  inset: 50% auto auto 50%;
+  width: 100vh;
+  width: 100dvh;
+  height: 100vw;
+  max-width: none;
+  transform: translate(-50%, -50%) rotate(-90deg);
+}
+.system-status {
+  position: absolute;
+  top: max(20px, env(safe-area-inset-top));
+  right: max(24px, env(safe-area-inset-right));
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 650;
+  text-shadow: 0 1px 5px #000a;
+  filter: drop-shadow(0 1px 2px #0005);
+}
+.island {
+  position: absolute;
+  top: max(10px, env(safe-area-inset-top));
+  left: 50%;
+  transform: translateX(-50%);
+  width: clamp(62px, 21vw, 94px);
+  height: 27px;
+  border-radius: 20px;
+  background: #090909;
+}
+.lock-clock {
+  position: absolute;
+  top: max(9%, calc(env(safe-area-inset-top) + 48px));
+  inset-inline: 10px;
+  display: grid;
+  justify-items: center;
+  color: #fff;
+  text-shadow: 0 1px 6px #0008, 0 2px 22px #0005;
+}
+.lock-glyph { margin-bottom: 9px; filter: drop-shadow(0 1px 3px #0007); }
+.calendar-date { font-size: clamp(16px, 2.6vmin, 25px); font-weight: 580; }
+.clock-time {
+  font-size: clamp(72px, 17vmin, 150px);
+  font-weight: 650;
+  letter-spacing: -.065em;
+  line-height: 1.04;
+  font-variant-numeric: tabular-nums;
+}
+.clock-time span { margin-left: .35em; font-size: .2em; letter-spacing: 0; font-weight: 650; }
+.unlock {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 12px 16px max(10px, env(safe-area-inset-bottom));
+  border-radius: 16px;
+  white-space: nowrap;
+  font-size: 14px;
+  font-weight: 600;
+  text-shadow: 0 1px 4px #000, 0 1px 12px #000a;
+  cursor: pointer;
+}
+.unlock:focus-visible { outline: 2px solid white; outline-offset: -3px; background: #0008; }
+.home-indicator { width: 112px; height: 5px; border-radius: 8px; background: currentColor; box-shadow: 0 1px 4px #0005; }
+[data-device="desktop"] .unlock { bottom: 3%; gap: 3px; }
+[data-device="desktop"] .clock-time { font-weight: 550; }
+@media (orientation: landscape) {
+  .device-screen:not([data-device="desktop"]) .lock-wallpaper { object-position: center 48%; }
+}
+@media (max-height: 540px) and (orientation: landscape) {
+  .device-screen:not([data-device="desktop"]) .lock-clock { inset: 18% auto auto max(5%, env(safe-area-inset-left)); }
+  .clock-time { font-size: clamp(48px, 16vmin, 78px); }
+}
+[data-device=desktop] .lock-clock {gap:4px}
+[data-device=desktop] .lock-clock :is(.clock-time,.calendar-date) {font-family:system-ui,sans-serif;font-weight:500;color:transparent;background:linear-gradient(145deg,#fff,#ede4ff);background-clip:text;text-shadow:none;filter:drop-shadow(0 2px 5px #171321aa)}
+[data-device=desktop] .clock-time {font-size:clamp(60px,11vh,112px);letter-spacing:-.045em}
+.drive-profile {position:absolute;bottom:clamp(16px,6vh,64px);inset-inline:0;display:grid;justify-items:center;gap:8px;color:white;text-shadow:0 1px 5px #000}
+.drive-profile img {width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:center 32%;border:1px solid #fff8}
+.drive-profile strong {font:600 16px system-ui}
+[data-device=desktop] .drive-profile .unlock {position:static;transform:none;display:flex;align-items:center;gap:9px;min-height:36px;padding:7px 17px;border-radius:99px;background:#362e474d;border:1px solid #ffffff75;backdrop-filter:blur(8px)}
+.drive-profile small {font-size:11px}
+@media(prefers-reduced-motion:no-preference){
+[data-stage=unlocking] [data-device=desktop] .lock-wallpaper {animation:drive-zoom .5s ease-out both}
+[data-stage=unlocking] [data-device=desktop] :is(.drive-profile,.lock-clock){animation:drive-out .3s ease-out both}
+[data-device=desktop] .free-board .shortcut {animation:drive-icon .23s ease-out both;animation-delay:calc(min(var(--index),17)*12ms)}
+@keyframes drive-icon {from{opacity:0;scale:.93}}
+@keyframes drive-out {to{opacity:0}}
+@keyframes drive-zoom {to{scale:1.025}}
+}

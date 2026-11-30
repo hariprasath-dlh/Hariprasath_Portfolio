@@ -1,0 +1,62 @@
+.screen-dim {position:fixed;inset:0;pointer-events:none;z-index:2147483647;background:rgb(0 0 0 / var(--dim))}
+[data-theme] dialog {filter:brightness(calc(1 - var(--dim)))}
+.mac-desktop .mac-menu {position:relative;z-index:5}
+.mac-menus>div {position:relative}
+.mac-menus button,.cc-trigger,.cc-panel button {cursor:pointer}
+.mac-menus>div>button {min-height:26px;border-radius:4px}
+.mac-menus>div>button[aria-expanded=true] {background:#8884}
+.menu-drop,.cc-panel {color:light-dark(#201f23,#faf9ff);background:light-dark(rgb(250 249 248 / .93),rgb(38 38 43 / .95));backdrop-filter:blur(16px);border:1px solid #8885;box-shadow:0 8px 28px #17111935}
+.menu-drop {position:absolute;top:100%;left:-5px;min-width:165px;max-height:75dvh;overflow:auto;border-radius:9px;padding:4px}
+.menu-drop button {display:block;text-align:left;padding:5px 9px;border-radius:5px;width:100%;font-size:13px}
+.menu-drop button:is(:hover,:focus-visible):enabled {background:#3268b8;color:white}
+.menu-drop button:disabled {opacity:.45;cursor:default}
+.cc-trigger {touch-action:none}
+.cc-panel {position:fixed;border-radius:22px;max-height:calc(100dvh - 48px);overflow:auto;width:min(340px,94vw);text-align:left;user-select:none}
+.cc-panel.cc-mac {inset:36px 10px auto auto;margin:0}
+.cc-panel.cc-touch {inset: max(10px,env(safe-area-inset-top)) max(10px,env(safe-area-inset-right)) auto auto;margin:0;width:min(400px,94vw)}
+.cc-touch::backdrop {background:#14122255}
+.cc-panel section {display:grid;gap:12px;padding:16px}
+.cc-panel header {display:flex;align-items:center;justify-content:space-between;touch-action:none}
+.cc-panel header button {padding:6px;border-radius:50%;background:#8882}
+.cc-tiles {display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.cc-tiles button,.cc-levels label {background:light-dark(#ffffffac,#ffffff10);border:1px solid #8883;border-radius:14px;display:flex;align-items:center;gap:8px;padding:10px;font-size:13px;font-weight:600}
+.cc-tiles svg,.cc-levels svg {width:19px;flex-shrink:0}
+.cc-tiles button[aria-pressed=true] svg {color:light-dark(#165db8,#8ec4ff)}
+.cc-levels {display:grid;gap:8px}
+.cc-levels label {flex-wrap:wrap}.cc-levels input {width:100%;accent-color:light-dark(#276bc1,#a2caff)}
+.cc-touch .cc-levels {grid-template-columns:1fr 1fr}
+.cc-touch .cc-levels label {flex-direction:column}
+.cc-touch .cc-levels input {writing-mode:vertical-lr;direction:rtl;height:clamp(55px,14dvh,120px);width:32px;touch-action:none}
+.cc-panel small {font-size:11px;color:GrayText}
+.cc-panel::backdrop {pointer-events:auto}
+@media(max-height:540px) and (orientation:landscape){.cc-touch section{grid-template-columns:1.6fr 1fr;gap:6px}.cc-touch header,.cc-touch small{grid-column:1/-1}.cc-panel.cc-touch{width:min(600px,94vw)}}
+@media(prefers-reduced-motion:no-preference){.cc-panel,.menu-drop{animation:mac-fade .15s ease-out}}
+.cc-touch .cc-tiles {touch-action:pan-x}.mac-menus strong {display:block;overflow:hidden;text-overflow:ellipsis;max-width:clamp(90px,14vw,220px)}
+.cc-panel {background:light-dark(#ebedf1d9,#24262ddc);box-shadow:inset 0 1px 0 #fff5,0 12px 36px #10152235}
+.cc-panel section {gap:8px}
+.cc-connectivity {padding:8px;border:1px solid #fff3;border-radius:19px;background:light-dark(#ffffff91,#ffffff13);grid-template-columns:repeat(3,1fr)}
+.cc-connectivity button,.cc-actions button {flex-direction:column;text-align:center;justify-content:center;font-size:11px;gap:4px}
+.cc-connectivity button {background:transparent;border:0;padding:4px}
+.cc-connectivity svg {border-radius:50%;padding:8px;width:36px;height:36px;background:#8883}
+.cc-connectivity button[aria-pressed=true] svg {background:#176bd6;color:white}
+.cc-actions {grid-template-columns:repeat(3,1fr);order:3}
+.cc-panel small {order:4}
+.cc-panel button:hover {filter:brightness(.94)}
+.cc-touch section {grid-template-columns:1.35fr 1fr}
+.cc-touch header,.cc-touch .cc-actions,.cc-touch small {grid-column:1/-1}
+.cc-touch .cc-connectivity {grid-template-columns:1fr 1fr;align-content:center}
+.cc-touch .cc-connectivity button:first-child {grid-column:1/-1;flex-direction:row;background:#8882;border-radius:99px}
+.cc-touch .cc-levels label {position:relative;min-height:110px;overflow:hidden;justify-content:end;text-align:center;padding:6px 1px;background:linear-gradient(to top,light-dark(#fff,#626876) var(--level),#8883 var(--level))}
+.cc-touch .cc-levels span {font-size:10px}
+.cc-touch .cc-levels input {position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0}
+.cc-touch .cc-levels label:focus-within {outline:2px solid Highlight}
+#desktop-notifications {position:fixed;inset:36px 10px auto auto;margin:0;width:min(320px,94vw);border:1px solid #8885;border-radius:20px;padding:16px;background:light-dark(#f2f3f5db,#292a30db);color:CanvasText;backdrop-filter:blur(14px);box-shadow:0 8px 28px #1113}
+#desktop-notifications p,.notifications section p {margin-top:12px;padding:16px;border-radius:14px;background:#8882}
+@media(prefers-reduced-motion:no-preference){.cc-touch[open]{animation:cc-down .22s ease-out}}
+@keyframes cc-down{from{opacity:0;transform:translateY(-18px)}}
+.cc-panel.cc-mac,#desktop-notifications {white-space:normal;box-sizing:border-box;max-width:calc(100vw - 16px);max-height:calc(100dvh - 46px);overflow:auto}
+.cc-mac section {grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:14px}
+.cc-mac :is(header,.cc-actions,.cc-levels,small){grid-column:1/-1}
+.cc-mac .cc-connectivity {grid-column:1/-1}
+.cc-mac :is(.cc-tiles button,.cc-levels label,input){min-width:0}
+.cc-mac .cc-levels input {flex-basis:100%;max-width:100%}
